@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3504" height="972" viewBox="0 0 3504 972">
+<rect x="0" y="0" width="3504" height="972" fill="#E5E7EB" id="Wireframes-Canvas"/>
+<text x="40" y="36" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#111827" text-anchor="start">FixIt — 02 Low-Fidelity Wireframes (8 Grayscale Screens • 393 × 852 px • 40px Spacing)</text>
+<g id="01-Home">
+<text x="40" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">01 Home</text>
+<rect x="40" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="01-Home-Frame"/>
+<text x="64" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="409" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="40" y="122" width="393" height="56" fill="#374151"/>
+<text x="60" y="156" font-family="Inter, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">FixIt</text>
+<text x="413" y="155" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#E2E8F0" text-anchor="end">Neighborhood</text>
+<rect x="60" y="196" width="353" height="128" fill="#E5E7EB" stroke="#D1D5DB" stroke-width="1" rx="14"/>
+<text x="76" y="228" font-family="Inter, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#374151" text-anchor="start">Spot. Snap. Pin. Track.</text>
+<text x="76" y="252" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Report neighborhood issues in 30 seconds.</text>
+<rect x="76" y="270" width="176" height="38" fill="#6B7280" rx="8"/>
+<text x="164" y="294" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">+ Report an Issue</text>
+<text x="60" y="356" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Quick Categories</text>
+<rect x="60" y="372" width="110" height="56" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="115" y="405" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">Pothole</text>
+<rect x="180" y="372" width="110" height="56" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="235" y="405" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">Streetlight</text>
+<rect x="300" y="372" width="110" height="56" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="355" y="405" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">Garbage</text>
+<rect x="60" y="442" width="110" height="56" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="115" y="475" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">Water</text>
+<rect x="180" y="442" width="110" height="56" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="235" y="475" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">Parks</text>
+<text x="60" y="538" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Recent Neighborhood Updates</text>
+<rect x="60" y="554" width="353" height="74" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="76" y="584" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111827" text-anchor="start">Broken Streetlight • Oak St</text>
+<rect x="76" y="594" width="92" height="22" fill="#E5E7EB" rx="11"/>
+<text x="122" y="609" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#374151" text-anchor="middle">In Progress</text>
+<rect x="60" y="642" width="353" height="74" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="76" y="672" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111827" text-anchor="start">Pothole • 4th Ave &amp; Main</text>
+<rect x="76" y="682" width="92" height="22" fill="#E5E7EB" rx="11"/>
+<text x="122" y="697" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#374151" text-anchor="middle">Submitted</text>
+<rect x="60" y="730" width="353" height="74" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="76" y="760" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#111827" text-anchor="start">Park Bench • Cedar Park</text>
+<rect x="76" y="770" width="92" height="22" fill="#E5E7EB" rx="11"/>
+<text x="122" y="785" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#374151" text-anchor="middle">Fixed</text>
+<rect x="40" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="105" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">Home</text>
+<text x="235" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Report</text>
+<text x="365" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">My Reports</text>
+</g>
+<g id="02-Select-Category">
+<text x="473" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">02 Select Category</text>
+<rect x="473" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="02-Select-Category-Frame"/>
+<text x="497" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="842" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="473" y="122" width="393" height="54" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="493" y="155" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#4B5563" text-anchor="start">&lt;  Back</text>
+<text x="669" y="155" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Select Category</text>
+<rect x="493" y="194" width="353" height="44" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="509" y="221" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Search issue category...</text>
+<rect x="493" y="256" width="353" height="86" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<rect x="507" y="275" width="48" height="48" fill="#E5E7EB" rx="10"/>
+<text x="569" y="294" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Pothole</text>
+<text x="569" y="316" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Damaged road or sidewalk</text>
+<rect x="493" y="358" width="353" height="86" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<rect x="507" y="377" width="48" height="48" fill="#E5E7EB" rx="10"/>
+<text x="569" y="396" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Streetlight</text>
+<text x="569" y="418" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Flickering or dark lamp</text>
+<rect x="493" y="460" width="353" height="86" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<rect x="507" y="479" width="48" height="48" fill="#E5E7EB" rx="10"/>
+<text x="569" y="498" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Garbage</text>
+<text x="569" y="520" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Overflowing bin or litter</text>
+<rect x="493" y="562" width="353" height="86" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<rect x="507" y="581" width="48" height="48" fill="#E5E7EB" rx="10"/>
+<text x="569" y="600" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Water Leak</text>
+<text x="569" y="622" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Burst pipe or drain</text>
+<rect x="493" y="664" width="353" height="86" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<rect x="507" y="683" width="48" height="48" fill="#E5E7EB" rx="10"/>
+<text x="569" y="702" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="start">Park</text>
+<text x="569" y="724" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Broken bench or play area</text>
+<rect x="473" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="538" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Home</text>
+<text x="668" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">Report</text>
+<text x="798" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">My Reports</text>
+</g>
+<g id="03-Nearby-Reports">
+<text x="906" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">03 Nearby Reports</text>
+<rect x="906" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="03-Nearby-Reports-Frame"/>
+<text x="930" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="1275" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="906" y="122" width="393" height="54" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="926" y="155" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#4B5563" text-anchor="start">&lt;  Back</text>
+<text x="1102" y="155" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Nearby Reports</text>
+<rect x="926" y="194" width="353" height="62" fill="#E5E7EB" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="940" y="219" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#374151" text-anchor="start">Duplicate Check: 2 issues near Maple Ave</text>
+<text x="940" y="240" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Upvote an existing report or create a new one.</text>
+<rect x="926" y="276" width="353" height="122" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="942" y="308" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">Streetlight Out • 142 Maple Ave</text>
+<text x="942" y="330" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Reported 2 days ago • Status: In Progress</text>
+<rect x="942" y="346" width="180" height="36" fill="#E5E7EB" stroke="#4B5563" stroke-width="1" rx="8"/>
+<text x="1032" y="369" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle">Upvote / Confirm (12 Upvotes)</text>
+<rect x="926" y="416" width="353" height="122" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="942" y="448" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">Dim Lamp • Maple &amp; 2nd</text>
+<text x="942" y="470" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Reported 2 days ago • Status: In Progress</text>
+<rect x="942" y="486" width="180" height="36" fill="#E5E7EB" stroke="#4B5563" stroke-width="1" rx="8"/>
+<text x="1032" y="509" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle">Upvote / Confirm (5 Upvotes)</text>
+<rect x="926" y="770" width="353" height="48" fill="#4B5563" rx="10"/>
+<text x="1102" y="799" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Report New Issue Anyway</text>
+<rect x="906" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="971" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Home</text>
+<text x="1101" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">Report</text>
+<text x="1231" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">My Reports</text>
+</g>
+<g id="04A-Report-Details-Empty">
+<text x="1339" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">04A Report Details Empty</text>
+<rect x="1339" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="04A-Report-Details-Empty-Frame"/>
+<text x="1363" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="1708" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="1339" y="122" width="393" height="54" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="1359" y="155" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#4B5563" text-anchor="start">&lt;  Back</text>
+<text x="1535" y="155" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Report Details</text>
+<text x="1359" y="204" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">1. Issue Photo (Required)</text>
+<rect x="1359" y="216" width="353" height="170" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" rx="12"/>
+<text x="1535" y="296" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">[ + Tap to Upload Issue Photo ]</text>
+<text x="1535" y="318" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Required before submitting</text>
+<text x="1359" y="418" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">2. Street Location</text>
+<rect x="1359" y="430" width="353" height="50" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="1375" y="460" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Pin street address...</text>
+<text x="1359" y="512" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">3. Description</text>
+<rect x="1359" y="524" width="353" height="110" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="1375" y="554" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Describe the hazard...</text>
+<rect x="1359" y="770" width="353" height="48" fill="#D1D5DB" rx="10"/>
+<text x="1535" y="799" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">Continue (Photo Required)</text>
+<rect x="1339" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="1404" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Home</text>
+<text x="1534" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">Report</text>
+<text x="1664" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">My Reports</text>
+</g>
+<g id="04B-Report-Details-Ready">
+<text x="1772" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">04B Report Details Ready</text>
+<rect x="1772" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="04B-Report-Details-Ready-Frame"/>
+<text x="1796" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="2141" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="1772" y="122" width="393" height="54" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="1792" y="155" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#4B5563" text-anchor="start">&lt;  Back</text>
+<text x="1968" y="155" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Report Details</text>
+<text x="1792" y="204" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">1. Issue Photo (Required)</text>
+<rect x="1792" y="216" width="353" height="170" fill="#374151" rx="12"/>
+<text x="1968" y="296" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Photo Attached: streetlight_142.jpg</text>
+<text x="1968" y="318" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#CBD5E1" text-anchor="middle">Tap to replace photo</text>
+<text x="1792" y="418" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">2. Street Location</text>
+<rect x="1792" y="430" width="353" height="50" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="1808" y="460" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="start">142 Maple Ave (GPS Verified)</text>
+<text x="1792" y="512" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">3. Description</text>
+<rect x="1792" y="524" width="353" height="110" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="1808" y="554" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="start">Streetlight near crosswalk is completely out.</text>
+<rect x="1792" y="770" width="353" height="48" fill="#4B5563" rx="10"/>
+<text x="1968" y="799" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Continue to Review</text>
+<rect x="1772" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="1837" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Home</text>
+<text x="1967" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">Report</text>
+<text x="2097" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">My Reports</text>
+</g>
+<g id="05-Review-Report">
+<text x="2205" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">05 Review Report</text>
+<rect x="2205" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="05-Review-Report-Frame"/>
+<text x="2229" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="2574" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="2205" y="122" width="393" height="54" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="2225" y="155" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#4B5563" text-anchor="start">&lt;  Back</text>
+<text x="2401" y="155" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Review Report</text>
+<rect x="2225" y="200" width="353" height="440" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="14"/>
+<rect x="2241" y="220" width="321" height="150" fill="#374151" rx="10"/>
+<text x="2401" y="300" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Attached Photo Preview</text>
+<text x="2241" y="404" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Category:</text>
+<text x="2325" y="404" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#111827" text-anchor="start">Streetlight</text>
+<text x="2241" y="456" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Location:</text>
+<text x="2325" y="456" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#111827" text-anchor="start">142 Maple Ave</text>
+<text x="2241" y="508" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Priority:</text>
+<text x="2325" y="508" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#111827" text-anchor="start">High (Safety Hazard)</text>
+<text x="2241" y="560" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Notes:</text>
+<text x="2325" y="560" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#111827" text-anchor="start">Streetlight near crosswalk is out.</text>
+<rect x="2225" y="770" width="353" height="48" fill="#6B7280" rx="10"/>
+<text x="2401" y="799" font-family="Inter, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Submit Ticket</text>
+<rect x="2205" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="2270" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Home</text>
+<text x="2400" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">Report</text>
+<text x="2530" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">My Reports</text>
+</g>
+<g id="06-Ticket-Confirmation">
+<text x="2638" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">06 Ticket Confirmation</text>
+<rect x="2638" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="06-Ticket-Confirmation-Frame"/>
+<text x="2662" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="3007" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="2638" y="122" width="393" height="54" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="2658" y="155" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#4B5563" text-anchor="start">&lt;  Back</text>
+<text x="2834" y="155" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Confirmation</text>
+<circle cx="2834" cy="340" r="48" fill="#E5E7EB" stroke="#374151" stroke-width="3"/>
+<text x="2834" y="348" font-family="Inter, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#374151" text-anchor="middle">OK</text>
+<text x="2834" y="424" font-family="Inter, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Report Submitted!</text>
+<rect x="2704" y="448" width="261" height="52" fill="#E5E7EB" stroke="#D1D5DB" stroke-width="1" rx="10"/>
+<text x="2834" y="480" font-family="Inter, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#374151" text-anchor="middle">Ticket ID: #FIX-2049</text>
+<text x="2834" y="532" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#6B7280" text-anchor="middle">Expected response: 24-48 hours</text>
+<rect x="2658" y="770" width="353" height="48" fill="#4B5563" rx="10"/>
+<text x="2834" y="799" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Track in My Reports</text>
+<rect x="2638" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="2703" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Home</text>
+<text x="2833" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Report</text>
+<text x="2963" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">My Reports</text>
+</g>
+<g id="07-My-Reports">
+<text x="3071" y="68" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#374151" text-anchor="start">07 My Reports</text>
+<rect x="3071" y="80" width="393" height="852" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5" rx="28" id="07-My-Reports-Frame"/>
+<text x="3095" y="108" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="start">9:41</text>
+<text x="3440" y="108" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="end">5G  100%</text>
+<rect x="3071" y="122" width="393" height="54" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="3091" y="155" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#4B5563" text-anchor="start">&lt;  Back</text>
+<text x="3267" y="155" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">My Reports</text>
+<rect x="3091" y="194" width="172" height="40" fill="#374151" rx="8"/>
+<text x="3177" y="219" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Active (2)</text>
+<rect x="3271" y="194" width="172" height="40" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1" rx="8"/>
+<text x="3357" y="219" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#6B7280" text-anchor="middle">Resolved (1)</text>
+<rect x="3091" y="256" width="353" height="118" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="3107" y="288" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">#FIX-2049 • Broken Streetlight</text>
+<text x="3107" y="310" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">142 Maple Ave</text>
+<rect x="3107" y="328" width="108" height="26" fill="#E5E7EB" rx="13"/>
+<text x="3161" y="345" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#374151" text-anchor="middle">Submitted</text>
+<rect x="3091" y="392" width="353" height="118" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="3107" y="424" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">#FIX-2031 • Deep Pothole</text>
+<text x="3107" y="446" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">4th Ave &amp; Main</text>
+<rect x="3107" y="464" width="108" height="26" fill="#E5E7EB" rx="13"/>
+<text x="3161" y="481" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#374151" text-anchor="middle">In Progress</text>
+<rect x="3091" y="528" width="353" height="118" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1" rx="12"/>
+<text x="3107" y="560" font-family="Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="start">#FIX-1988 • Park Bench</text>
+<text x="3107" y="582" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Cedar Park</text>
+<rect x="3107" y="600" width="108" height="26" fill="#E5E7EB" rx="13"/>
+<text x="3161" y="617" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#374151" text-anchor="middle">Fixed</text>
+<rect x="3071" y="864" width="393" height="68" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1"/>
+<text x="3136" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Home</text>
+<text x="3266" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Report</text>
+<text x="3396" y="904" font-family="Inter, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#4B5563" text-anchor="middle">My Reports</text>
+</g>
+</svg>
